@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Khan — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700&family=Jetbrains+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="a.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-bar"></div>
+    <p class="loader-text">Loading<span class="loader-dots">...</span></p>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">ASAD KHAN<span>.</span></a>
+    <nav class="nav-menu">
+      <a href="#about"    class="nav-link" data-text="About">About</a>
+      <a href="#work"     class="nav-link" data-text="Work">Work</a>
+      <a href="#skills"   class="nav-link" data-text="Skills">Skills</a>
+      <a href="#contact"  class="nav-link" data-text="Contact">Contact</a>
+    </nav>
+    <a href="mailto:alex@example.com" class="nav-cta">Hire Me →</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"   class="mobile-link">About</a>
+    <a href="#work"    class="mobile-link">Work</a>
+    <a href="#skills"  class="mobile-link">Skills</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text" aria-hidden="true">DEVELOPER</div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Full-Stack Developer · Karachi</span>
+        <span class="status-badge"><span class="status-dot"></span>Open to work</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-row">Crafting</span>
+        <span class="title-row accent-row">Digital</span>
+        <span class="title-row">Experiences.</span>
+      </h1>
+
+      <p class="hero-desc">
+        I design and build fast, beautiful web applications<br/>
+        that solve real problems and delight users.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn-main">
+          <span>See My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-count="30">0</span><span class="stat-num">+</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="3">0</span><span class="stat-num">+</span>
+        <span class="stat-label">Years Exp</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="15">0</span><span class="stat-num">+</span>
+        <span class="stat-label">Clients</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="about">
+    <div class="about-left">
+      <div class="about-img-wrapper">
+        <div class="about-img-placeholder">
+          <span>AK</span>
+        </div>
+        <div class="about-img-tag">
+          <span>📍</span> Karachi, PK
+        </div>
+      </div>
+    </div>
+    <div class="about-right">
+      <p class="section-eyebrow">// about me</p>
+      <h2 class="section-title">The person<br/><em>behind the code.</em></h2>
+      <p class="about-body">
+        Hey, I'm <strong>ASAD Khan</strong> — a full-stack web developer who obsesses over
+        clean code and even cleaner interfaces. I turn complex problems into elegant,
+        user-friendly digital products.
+      </p>
+      <p class="about-body">
+        From building real-time apps to designing pixel-perfect UIs,
+        I bring both technical depth and a sharp eye for design to every project.
+      </p>
+      <div class="about-tags">
+        <span class="tag">Problem Solver</span>
+        <span class="tag">UI Enthusiast</span>
+        <span class="tag">Clean Code Advocate</span>
+        <span class="tag">Open Source</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WORK ===================== -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <p class="section-eyebrow">// selected work</p>
+      <h2 class="section-title">Projects that<br/><em>matter.</em></h2>
+    </div>
+
+    <div class="projects-list">
+
+      <article class="project-item" data-index="01">
+        <div class="project-meta">
+          <span class="project-num">01</span>
+          <div class="project-tags-row">
+            <span class="p-tag">Full-Stack</span>
+            <span class="p-tag">Real-Time</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-name">DevBoard</h3>
+          <p class="project-about">Real-time project management platform with Kanban boards, GitHub integration & live team collaboration.</p>
+        </div>
+        <div class="project-stack">
+          <span>Next.js</span><span>Socket.io</span><span>PostgreSQL</span>
+        </div>
+        <a href="#" class="project-link" aria-label="View DevBoard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </article>
+
+      <article class="project-item" data-index="02">
+        <div class="project-meta">
+          <span class="project-num">02</span>
+          <div class="project-tags-row">
+            <span class="p-tag">E-Commerce</span>
+            <span class="p-tag">Headless</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-name">ShopKit</h3>
+          <p class="project-about">Headless e-commerce storefront with blazing performance, Stripe payments, and CMS-driven content management.</p>
+        </div>
+        <div class="project-stack">
+          <span>React</span><span>Stripe API</span><span>Sanity CMS</span>
+        </div>
+        <a href="#" class="project-link" aria-label="View ShopKit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </article>
+
+      <article class="project-item" data-index="03">
+        <div class="project-meta">
+          <span class="project-num">03</span>
+          <div class="project-tags-row">
+            <span class="p-tag">Backend</span>
+            <span class="p-tag">Security</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-name">AuthKit</h3>
+          <p class="project-about">Production-ready auth microservice with JWT, OAuth2, role-based access control, and full audit logging.</p>
+        </div>
+        <div class="project-stack">
+          <span>Node.js</span><span>MongoDB</span><span>Docker</span>
+        </div>
+        <a href="#" class="project-link" aria-label="View AuthKit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </article>
+
+      <article class="project-item" data-index="04">
+        <div class="project-meta">
+          <span class="project-num">04</span>
+          <div class="project-tags-row">
+            <span class="p-tag">AI/ML</span>
+            <span class="p-tag">Dashboard</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-name">InsightAI</h3>
+          <p class="project-about">AI-powered analytics dashboard that turns raw data into actionable visual insights using natural language queries.</p>
+        </div>
+        <div class="project-stack">
+          <span>Python</span><span>OpenAI</span><span>D3.js</span>
+        </div>
+        <a href="#" class="project-link" aria-label="View InsightAI">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="skills" id="skills">
+    <div class="section-header centered">
+      <p class="section-eyebrow">// expertise</p>
+      <h2 class="section-title">Tools of<br/><em>the trade.</em></h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>Frontend</h3>
+        <ul>
+          <li>React / Next.js</li>
+          <li>TypeScript</li>
+          <li>Tailwind CSS</li>
+          <li>Framer Motion</li>
+        </ul>
+      </div>
+      <div class="skill-card featured">
+        <div class="skill-icon">🛠</div>
+        <h3>Backend</h3>
+        <ul>
+          <li>Node.js / Express</li>
+          <li>PostgreSQL / MongoDB</li>
+          <li>REST & GraphQL</li>
+          <li>Redis / WebSockets</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">☁️</div>
+        <h3>DevOps</h3>
+        <ul>
+          <li>Docker / Kubernetes</li>
+          <li>AWS / Vercel</li>
+          <li>CI/CD Pipelines</li>
+          <li>Linux / Bash</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="section-eyebrow">// get in touch</p>
+      <h2 class="contact-title">Have a project<br/>in mind?</h2>
+      <p class="contact-sub">Let's build something amazing together. I'm currently available for freelance work and full-time opportunities.</p>
+
+      <a href="mailto:alex@example.com" class="email-link">
+        alex@example.com
+        <span class="email-arrow">↗</span>
+      </a>
+
+      <div class="social-row">
+        <a href="https://github.com/"   target="_blank" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" class="social-btn">LinkedIn</a>
+        <a href="https://twitter.com/"  target="_blank" class="social-btn">Twitter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <span>© 2026 Alex Khan — Built with passion in Karachi 🇵🇰</span>
+    <span class="footer-right">Designed & Developed by Alex Khan</span>
+  </footer>
+
+  <script src="b.js"></script>
+</body>
+</html> 
